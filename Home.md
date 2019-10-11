@@ -10,7 +10,7 @@ Bython functionality is/will-be divided into four sub-packages:
 The functionalities introduced so far have been tested locally. Please leave a comment (kapoor.abhijeet@gmail.com) if you have any suggestions, or report an issue if you find some bugs.
 
 # Why another package
-The idea behind Bython is not to reinvent the wheel but rather is to build a general extensible framework to perform sophisticated analysis on bio-molecules borrowing basic functionalities from other open source software (such as RDKit, MDTraj etc.).
+The idea behind Bython is not to reinvent the wheel but rather is to build a general extensible framework to perform sophisticated analysis on bio-molecules borrowing functionalities from other open source software (such as RDKit, MDTraj etc.).
 
 # Prerequsites
 1. Python2
