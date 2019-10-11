@@ -21,4 +21,4 @@ The idea behind Bython is not to reinvent the wheel but rather is to build a gen
 Bython is licensed under MIT license.
 
 # Tutorial
-A preliminary tutorial is provided here: 
+A preliminary tutorial is provided here: https://github.com/akapoor85/Bython/tree/master/docs/Tutorial
